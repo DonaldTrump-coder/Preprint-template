@@ -1,1 +1,13 @@
 *.tmp
+
+# LaTeX, BibTeX, and latexmk build files
+*.aux
+*.bbl
+*.blg
+*.brf
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+/.template-build/

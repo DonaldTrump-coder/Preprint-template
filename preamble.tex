@@ -1,0 +1,24 @@
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{xspace}
+
+\usepackage{xcolor}
+\definecolor{tabfirst}{HTML}{F2B2B9}
+\definecolor{tabsecond}{HTML}{FCE2E5}
+\definecolor{tabdrop}{RGB}{220,0,0}
+
+\makeatletter
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{0.18\baselineskip}{-1em}{\normalfont\normalsize\bfseries}}
+\makeatother
+
+\setlength{\textfloatsep}{5pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{4pt plus 2pt minus 2pt}
+\setlength{\floatsep}{4pt plus 2pt minus 2pt}
+\setlength{\dblfloatsep}{4pt plus 2pt minus 2pt}
+\setlength{\intextsep}{4pt plus 2pt minus 2pt}
+
+\AtBeginDocument{\renewcommand{\crefrangeconjunction}{--}\captionsetup[table]{skip=3pt}\captionsetup[figure]{skip=4pt}}
